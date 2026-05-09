@@ -2,7 +2,7 @@
 
 # Medium Article - https://medium.com/@wahanesankalp29/from-molecules-to-models-foundation-models-in-molecular-property-prediction-c4377ba7a88f
 
-# Video Presentation -
+# Video Presentation - https://drive.google.com/file/d/1ry1VGuGtG_4N_vhoHy_oWfBYewayz4fR/view?usp=sharing
 
 # Presentation - https://docs.google.com/presentation/d/1u4rMCt7ODBc6Mq6Y5POPWELL73_SsdiQgV6b1QxWiw4/edit?usp=sharing
 
